@@ -1,0 +1,45 @@
+# Obsidian workspace bestanden (apparaat-specifiek)
+.obsidian/workspace.json
+.obsidian/workspace
+.obsidian/workspace-mobile.json
+
+# Cache bestanden
+.obsidian/cache/
+
+# Plugin binaries (installeer deze apart op elk apparaat)
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/manifest.json
+.obsidian/plugins/*/styles.css
+
+# Sync configuratie (als je Obsidian Sync niet gebruikt)
+.obsidian/sync-config.json
+
+# Prullenbak
+.trash/
+
+# macOS systeem bestanden
+*DS_Store*
+._*
+.Spotlight-V100
+.Trashes
+
+# Android/Linux systeem bestanden
+.nomedia
+*~
+
+# Tijdelijke bestanden
+*.tmp
+*.temp
+~*
+
+# Backup bestanden
+*.bak
+
+# Log bestanden
+*.log
+
+
+
+
+# Ignore Smart Environment folder
+.smart-env
